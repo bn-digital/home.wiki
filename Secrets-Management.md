@@ -1,16 +1,14 @@
-## Secrets 
-
-### Key/Value store
+## Key/Value store
 
 [Vault by HashiCorp](https://www.vaultproject.io/)
 
-#### **Endpoint**
+### **Endpoint**
 
 [BN Vault](https://vault.bndigital.dev)
 
 > For authentication, generate Github Token as [discussed](https://github.com/bn-digital/home/discussions/25#discussioncomment-1248114)
 
-#### **Path pattern**
+### **Path pattern**
 
 `/secrets/projects/:project`
 
@@ -18,7 +16,7 @@
 | --- | --- |
 | Project | Name of current project - used as only one root for all dependent configurations and credentials |
 
-#### **Materialized path pattern** 
+### **Materialized path pattern** 
 
 `:provider/:service/:environment`
 
@@ -28,18 +26,20 @@
 | Service | Optionally, application name in case of multiple |
 | Environment | Optionally, environment name (could be one of: `development` | `staging` | `production` |
 
-#### **Key pattern** 
+### **Key pattern** 
 
 `kebab-case`
 
 > Consistent naming desired, as well as environment naming convention. Also, credentials are grouped by application, avoiding extra prefixing
+
+### Usage 
 
 #### Examples
 
 `APP_GOOGLE_CLIENT_SECRET` environment variable
 `projects/app/google/client-secret` secret path
 
-### Local provisioning
+#### Local provisioning
 
 To populate, perform next steps:
 
