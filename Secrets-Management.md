@@ -4,13 +4,13 @@
 
 [Vault by HashiCorp](https://www.vaultproject.io/)
 
-#### **Endpoint**: 
+#### **Endpoint**
 
 [BN Vault](https://vault.bndigital.dev)
 
 > For authentication, generate Github Token as [discussed](https://github.com/bn-digital/home/discussions/25#discussioncomment-1248114)
 
-#### **Path**: 
+#### **Path pattern**
 
 `/secrets/projects/:project`
 
