@@ -49,8 +49,8 @@ To populate, perform next steps:
 4. Create `.env` with following content (it will not be replaced after pulling values from Vault):
 
 ```dotenv
-VAULT_ENDPOINT=vault-public-endpoint-to-fetch-configurations-from
-GITHUB_TOKEN=your-github-token-for-authenticating-vault
+VAULT_ENDPOINT=https://%vault-url%
+GITHUB_TOKEN=%github-token%
 ``` 
 
 5. Prepend that command in `start` script for your convenience:
