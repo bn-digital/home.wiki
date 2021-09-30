@@ -49,8 +49,8 @@ To populate, perform next steps:
 4. Create `.env` with following content (it will not be replaced after pulling values from Vault):
 
 ```dotenv
-VAULT_ENDPOINT=https://%vault-url%
-GITHUB_TOKEN=%github-token%
+VAULT_ENDPOINT=${{ vault-url }} # something like https://vault.acme.com
+GITHUB_TOKEN=${{ github-token }} # something like ghp_50005b28B37VAlq8aaAQm19a
 ``` 
 
 5. Prepend that command in `start` script for your convenience:
