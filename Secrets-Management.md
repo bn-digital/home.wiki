@@ -1,12 +1,52 @@
-## Vault
+## Introduction
 
-[Vault by HashiCorp](https://www.vaultproject.io/)
+We all have secrets, and we keep them, you know, in secret. 
+But when it comes to our clients' secrets, we need to keep them twice more thoroughly. 
+That's why we use [Vault by HashiCorp](https://www.vaultproject.io/), an enterprise-grade secrets repository. It allows to securely store all passwords, tokens, certificates, and smoothly integrate them into the codebase. 
 
-### **Endpoint**
+## Access
 
+You can access a web-based interface here:
 [BN Vault](https://vault.bndigital.dev)
 
 > For authentication, generate Github Token as [discussed](https://github.com/bn-digital/home/discussions/25#discussioncomment-1248114)
+
+## Structure
+
+```
+vault
+├── accounts
+│   └── <service uri>
+│       └── <account identifier>
+│           └── [key-value]
+├── projects
+│   └── <project name> - same as repository name
+│       ├── global
+│       │   └── <account identifier>
+│       │       └── [key-value]
+│       ├── infra-stage
+│       │   └── <account identifier>
+│       │       └── [key-value]
+│       ├── infra-prod
+│       │   └── <account identifier>
+│       │       └── [key-value]
+│       ├── infra-xxx
+│       │   └── <account identifier>
+│       │       └── [key-value]
+│       └── extras
+│           └── 
+│               └── <account identifier>
+│                   └── [key-value]
+├── personal
+│   ├── [certificate 1]
+│   ├── [certificate 2]
+│   └── [certificate x]
+└── templates
+    ├── project
+    │   └── ...
+    └── <service>
+        └── ...
+```
 
 ### **Path pattern**
 
@@ -61,3 +101,9 @@ GITHUB_TOKEN=${{ github-token }} # something like ghp_50005b28B37VAlq8aaAQm19a
   }
 }
 ```
+
+## Q&A
+
+Why can't we store all secrets in a repository? — Cause it is insecure, especially for the front-end part. You can't store any secret on the front-end side, as it could be simply reverse-engineered and stolen.
+Why can't we store secrets on local machines? – Cause it is both insecure and not scalable. Remember, we work as a team, and sharing passwords securely is important. You can't just send a password in an email or a slack channel, even a client does that.
+Why it is so important? – Cause it is a security issue, and security is treated as one of the most important human needs. That is our obligation as a team and as an organisation to keep clients' secrets as secure as possible.
