@@ -14,7 +14,7 @@ You can access a web-based interface here:
 ## Structure
 
 ```
-vault
+vault.bndigital.dev
 ├── accounts
 │   └── <service uri>
 │       └── <account identifier>
@@ -46,6 +46,45 @@ vault
     │   └── ...
     └── <service>
         └── ...
+```
+
+### Overview
+
+In the vault, there are the next root directories:
+
+* **accounts** folder stores all credentials to log into somewhere. If you need to have login/pass to an external or internal system, you would mostly find credentials right here.
+* **projects** folder stores all project-specific credentials. They should be applicable to this and only this project.
+* **personal** folder stores all secure data of you as a BN Digital Engineer.
+* **templates** folder doesn't store actual credentials but provide a straightforward structure that you are encouraged to copy.
+
+
+### Accounts structure
+
+In the **accounts** folder, you will find all unique resource identifiers folders. Search for __figma__ if you want to log into Figma account.
+Inside the folder, you would find the account ID and key-value pairs inside.
+
+### Projects structure
+
+In the **projects** folder, you will find all project identifiers folders. Their names should correspond to github repository and PM tool name. 
+Inside the folder, you could find the next structure:
+
+```
+<project name>
+├── global
+│   └── <account identifier>
+│       └── [key-value]
+├── infra-stage
+│   └── <account identifier>
+│       └── [key-value]
+├── infra-prod
+│   └── <account identifier>
+│       └── [key-value]
+├── infra-xxx
+│   └── <account identifier>
+│       └── [key-value]
+└── extras
+    └── <account identifier>
+        └── [key-value]
 ```
 
 ### **Path pattern**
