@@ -114,7 +114,6 @@ Inside the folder, you could find the next structure:
 
 <details>
   <summary>Project structure example</summary>
-
 ```
 demoproject
 ├── global
@@ -133,7 +132,6 @@ demoproject
 └── extras
     └── temp-certificate
         └── public   > **********
-
 ```
 </details>
 
