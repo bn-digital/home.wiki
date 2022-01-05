@@ -167,6 +167,16 @@ DOMAIN=${{projects/demoproject/infra-stage/digitalocean/domain}}
 TOKEN=${{projects/demoproject/infra-stage/digitalocean/token}}
 
 ``` 
+
+`DOMAIN` is the name of a variable, you can name it as you wish.
+`projects/demoproject/infra-stage/digitalocean/domain` is a link to a vault secret. The structure is super-straightforward:
+
+```
+projects / demoproject / infra-stage / digitalocean/domain
+
+```
+
+
 **Step 3.** From now on, you would be able to use a secret with simple `process.env.DOMAIN` and `process.env.TOKEN` calls.
  
 ## Q&A
