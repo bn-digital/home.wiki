@@ -137,9 +137,9 @@ demoproject
 
 ## **Conventions** 
 
-Use `kebab-case` for all folder names.
-Use `cameCase` for secrets naming.
-Avoid symbols of all kinds except for `-` and `@`
+Use `kebab-case` for all folder names.  
+Use `cameCase` for secrets naming.  
+Avoid symbols of all kinds except for `-` and `@`. 
 
 > Consistent naming desired, as well as environment naming convention. Also, credentials are grouped by application, avoiding extra prefixing
 
@@ -158,7 +158,7 @@ When we store secrets in the vault, we need to retrieve them when we need them.
 }
 
 ```
-</details
+</details>
 2. Now, we need to propagate the information from the vault into the project. All secrets should go to .env file first, then you would be able to use it in your code. To get vault secrets to the `.env` file, you would need to create a `.env.dist` template file, declare variables, and assign a secret per variable. Your `.env.dist` file should look like:
 
 ```dotenv
