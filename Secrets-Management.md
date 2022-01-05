@@ -65,6 +65,7 @@ Inside the folder, you would find the account ID and key-value pairs inside.
 
 <details>
   <summary>Example</summary>
+
 ```
 accounts
 ├── figma
@@ -77,6 +78,7 @@ accounts
 │       └── token    > ****************
 │       └── password > ********
 └── ...
+
 ```
 </details>
 
