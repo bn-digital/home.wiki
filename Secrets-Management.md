@@ -204,34 +204,3 @@ _Why can't we store secrets on local machines?_ – Cause it is both insecure an
 
 _Why it is so important?_ – Cause it is a security issue, and security is treated as one of the most important human needs. That is our obligation as a team and as an organisation to keep clients' secrets as secure as possible.
 
-***
-
-
-### Examples
-
-`APP_GOOGLE_CLIENT_SECRET` environment variable
-`projects/app/google/client-secret` secret path
-
-#### Local provisioning
-
-To populate, perform next steps:
-
-1. Add [@bn-digital/vault](https://www.npmjs.com/package/@bn-digital/vault-env) in `package.json` `devDependencies`
-2. Create `.env.dist` if your package require dynamic configuration
-3. Populate `.env.dist` with required keys and complete paths to your secret as value [see sample](#examples)
-4. Create `.env` with following content (it will not be replaced after pulling values from Vault):
-
-```dotenv
-VAULT_ENDPOINT=${{ vault-url }} # something like https://vault.acme.com
-GITHUB_TOKEN=${{ github-token }} # something like ghp_50005b28B37VAlq8aaAQm19a
-``` 
-
-5. Prepend that command in `start` script for your convenience:
-```json
-{
-  "scripts": {
-    "start": "vault-env && webpack serve --mode=development"
-  }
-}
-```
-
