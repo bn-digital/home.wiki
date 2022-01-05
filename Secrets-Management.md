@@ -147,18 +147,19 @@ Avoid symbols of all kinds except for `-` and `@`.
 
 When we store secrets in the vault, we need to retrieve them when we need them.
 
-1. We need an npm package be installed into the project. To do that, add [@bn-digital/vault](https://www.npmjs.com/package/@bn-digital/vault-env) in `package.json` to `devDependencies` section.  
+**Step 1.** We need an npm package be installed into the project. To do that, add [@bn-digital/vault](https://www.npmjs.com/package/@bn-digital/vault-env) in `package.json` to `devDependencies` section.  
+
 <details>
   <summary>package.json part</summary>
 
 ```json
 "devDependencies": {
-  "@bn-digital/vault-env": "^1.4.0",
-  ...
+  "@bn-digital/vault-env": "^1.4.0"
 }
 ```
 </details>
-2. Now, we need to propagate the information from the vault into the project. All secrets should go to .env file first, then you would be able to use it in your code. To get vault secrets to the `.env` file, you would need to create a `.env.dist` template file, declare variables, and assign a secret per variable. Your `.env.dist` file should look like:
+
+**Step 2.** Now, we need to propagate the information from the vault into the project. All secrets should go to .env file first, then you would be able to use it in your code. To get vault secrets to the `.env` file, you would need to create a `.env.dist` template file, declare variables, and assign a secret per variable. Your `.env.dist` file should look like:
 
 ```dotenv
 
@@ -166,13 +167,15 @@ DOMAIN=${{projects/demoproject/infra-stage/digitalocean/domain}}
 TOKEN=${{projects/demoproject/infra-stage/digitalocean/token}}
 
 ``` 
-3. From now on, you would be able to use a secret with simple `process.env.DOMAIN` and `process.env.TOKEN` calls.
+**Step 3.** From now on, you would be able to use a secret with simple `process.env.DOMAIN` and `process.env.TOKEN` calls.
  
 ## Q&A
 
-Why can't we store all secrets in a repository? — Cause it is insecure, especially for the front-end part. You can't store any secret on the front-end side, as it could be simply reverse-engineered and stolen.
-Why can't we store secrets on local machines? – Cause it is both insecure and not scalable. Remember, we work as a team, and sharing passwords securely is important. You can't just send a password in an email or a slack channel, even a client does that.
-Why it is so important? – Cause it is a security issue, and security is treated as one of the most important human needs. That is our obligation as a team and as an organisation to keep clients' secrets as secure as possible.
+_Why can't we store all secrets in a repository?_ — Cause it is insecure, especially for the front-end part. You can't store any secret on the front-end side, as it could be simply reverse-engineered and stolen.
+
+_Why can't we store secrets on local machines?_ – Cause it is both insecure and not scalable. Remember, we work as a team, and sharing passwords securely is important. You can't just send a password in an email or a slack channel, even a client does that.
+
+_Why it is so important?_ – Cause it is a security issue, and security is treated as one of the most important human needs. That is our obligation as a team and as an organisation to keep clients' secrets as secure as possible.
 
 ***
 
