@@ -147,16 +147,15 @@ Avoid symbols of all kinds except for `-` and `@`.
 
 When we store secrets in the vault, we need to retrieve them when we need them.
 
-1. We need an npm package be installed into the project. To do that, add [@bn-digital/vault](https://www.npmjs.com/package/@bn-digital/vault-env) in `package.json` to `devDependencies` section.
+1. We need an npm package be installed into the project. To do that, add [@bn-digital/vault](https://www.npmjs.com/package/@bn-digital/vault-env) in `package.json` to `devDependencies` section.  
 <details>
-  <summary>Project structure example</summary>
-```json
+  <summary>package.json part</summary>
 
+```json
 "devDependencies": {
   "@bn-digital/vault-env": "^1.4.0",
   ...
 }
-
 ```
 </details>
 2. Now, we need to propagate the information from the vault into the project. All secrets should go to .env file first, then you would be able to use it in your code. To get vault secrets to the `.env` file, you would need to create a `.env.dist` template file, declare variables, and assign a secret per variable. Your `.env.dist` file should look like:
