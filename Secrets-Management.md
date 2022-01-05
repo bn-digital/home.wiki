@@ -63,6 +63,23 @@ In the vault, there are the next root directories:
 In the **accounts** folder, you will find all unique resource identifiers folders. Search for __figma__ if you want to log into Figma account.
 Inside the folder, you would find the account ID and key-value pairs inside.
 
+<details>
+  <summary>Example</summary>
+```
+accounts
+├── figma
+│   └── design@bndigital.co
+│       └── login    > design@bndigital.co
+│       └── password > ********
+├── mailgun
+│   └── info@bndigital.co
+│       └── login    > info@bndigital.co
+│       └── token    > ****************
+│       └── password > ********
+└── ...
+```
+</details>
+
 ### Projects structure
 
 In the **projects** folder, you will find all project identifiers folders. Their names should correspond to github repository and PM tool name. 
@@ -86,6 +103,14 @@ Inside the folder, you could find the next structure:
     └── <account identifier>
         └── [key-value]
 ```
+
+* **global** folder stores all credentials that are common to the whole project. For instance, it could be BN Digital Strapi credentials, or Google API key. The folder should not contain anything infrastructure-related.
+* **infra-stage** is a mandatory folder that stores all secrets regarding the staging environment and is exclusive to it. Databases, login/password pairs should go there if they are not common throughout the whole project.
+* **infra-prod** is a folder to keep if we took the responsibility to go production.
+* If we need to have another environment, a separate folder could be created with the name "infra-" and an identifier. It could be **infra-qa, infra-stage2,** etc. 
+* All other secrets that for any reason don't match with the pattern go to the **extras* folder.
+
+
 
 ### **Path pattern**
 
