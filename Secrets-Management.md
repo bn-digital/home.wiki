@@ -178,6 +178,23 @@ projects / demoproject / infra-stage / digitalocean/domain
 
 
 **Step 3.** From now on, you would be able to use a secret with simple `process.env.DOMAIN` and `process.env.TOKEN` calls.
+
+**Step 4.** To test the project locally, you would need to create your local `.env` file. It should look like:
+
+```dotenv
+VAULT_ENDPOINT=${{ https://vault.bndigital.dev }}
+GITHUB_TOKEN=${{ YOUR_GITHUB_TOKEN }}
+``` 
+**Attention!** `.env` file should not go to git. By default it is ignored, and so should it be.
+
+After that, prepend that command in `start` script for your convenience:
+```json
+{
+  "scripts": {
+    "start": "vault-env && strapi develop"
+  }
+}
+```
  
 ## Q&A
 
