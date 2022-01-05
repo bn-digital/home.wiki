@@ -64,7 +64,7 @@ In the **accounts** folder, you will find all unique resource identifiers folder
 Inside the folder, you would find the account ID and key-value pairs inside.
 
 <details>
-  <summary>Example</summary>
+  <summary>Accounts structure example</summary>
 
 ```
 accounts
@@ -112,7 +112,30 @@ Inside the folder, you could find the next structure:
 * If we need to have another environment, a separate folder could be created with the name "infra-" and an identifier. It could be **infra-qa, infra-stage2,** etc. 
 * All other secrets that for any reason don't match with the pattern go to the **extras* folder.
 
+<details>
+  <summary>Project structure example</summary>
 
+```
+demoproject
+├── global
+│   └── strapi
+│       └── login    > dev@bndigital.co
+│       └── password > ********
+├── infra-stage
+│   ├── digitalocean
+│   │   └── domain   > s.example.com
+│   │   └── token    > ****************
+│   └── smtp
+│       └── host     > smtp.example.com
+│       └── port     > 587
+│       └── user     > info@example.com
+│       └── password > **********
+└── extras
+    └── temp-certificate
+        └── public   > **********
+
+```
+</details>
 
 ### **Path pattern**
 
