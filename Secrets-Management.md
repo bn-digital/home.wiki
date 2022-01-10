@@ -34,7 +34,7 @@ vault.bndigital.dev
 │       │   └── <account identifier>
 │       │       └── [key-value]
 │       └── extras
-│           └── 
+│           └── <service uri>
 │               └── <account identifier>
 │                   └── [key-value]
 ├── personal
