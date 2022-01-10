@@ -169,11 +169,12 @@ TOKEN=${{projects/demoproject/infra-stage/digitalocean/token}}
 ``` 
 
 `DOMAIN` is the name of a variable, you can name it as you wish.
-`projects/demoproject/infra-stage/digitalocean/domain` is a link to a vault secret. The structure is super-straightforward:
+`projects/demoproject/infra-stage/digitalocean/domain` is a link to a vault secret value. The structure is super-straightforward:
 
 ```
-projects / demoproject / infra-stage / digitalocean/domain
-
+ projects / demoproject / infra-stage / digitalocean / domain
+└───────── └──────────── └─────────── └───────────── └───────
+   root     project name   "folder"       service     key
 ```
 
 
