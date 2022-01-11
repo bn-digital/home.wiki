@@ -183,9 +183,17 @@ TOKEN=${{projects/demoproject/infra-stage/digitalocean/token}}
 **Step 4.** To test the project locally, you would need to create your local `.env` file. It should look like:
 
 ```dotenv
-VAULT_ENDPOINT=${{ https://vault.bndigital.dev }}
+VAULT_ENDPOINT=https://vault.bndigital.dev
 GITHUB_TOKEN=${{ YOUR_GITHUB_TOKEN }}
 ``` 
+
+It should look like
+
+```dotenv
+VAULT_ENDPOINT=https://vault.bndigital.dev
+GITHUB_TOKEN=supersecrettoken102934920
+``` 
+
 **Attention!** `.env` file should not go to git. By default it is ignored, and so should it be.
 
 After that, prepend that command in `start` script for your convenience:
