@@ -138,7 +138,7 @@ demoproject
 ## **Conventions** 
 
 Use `kebab-case` for all folder names.  
-Use `cameCase` for secrets naming.  
+Use `camelCase` for secrets naming.  
 Avoid symbols of all kinds except for `-` and `@`. 
 
 > Consistent naming desired, as well as environment naming convention. Also, credentials are grouped by application, avoiding extra prefixing
