@@ -76,7 +76,7 @@ appname
 ```
 
 Notes:
-* you would find some app-specific files here and there, because of each app specifics.
+* You would find some app-specific files here and there, because of each app specifics.
 * `.env' file should be created manually followed by instructions.
 * `package.json` is the main place to add npm packages, run scripts, etc.
 * `README.md` should answer questions on what app does and how to run it.
@@ -116,7 +116,7 @@ src
 ```
 
 Notes:
-* keed `components` and `pages` folders flat, do not create a folder with folders inside. 
+* Keep `components` and `pages` folders flat, do not create a folder with folders inside. 
 
 ## Naming conventions for a project
 
