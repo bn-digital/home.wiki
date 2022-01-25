@@ -7,23 +7,23 @@ This is a ruleset that defines guides of a project structure management. Why doe
 
 There are several generic, vague rules that put other things in structure. All other rules and minor things would be easy to understand if you remember those.
 
-### Follow the SOLID approach
+*Follow the SOLID approach*
 
 Create single-responsibility, open to extension, closed for modification, replaceable components with specific interfaces that depend on abstractions. That's what the SOLID principle does. Ignore this approach right after you master it.
 
-### Re-use reliable things as much as possible
+*Re-use reliable things as much as possible*
 
 Do not write code if you can. Take something that is written, re-use, override. 99% of challenges were solved by others previously.
 
-### Understand what have you copied
+*Understand what have you copied*
 
 If you copy something, read the documentation and understand how it works. No need to dive into details, but you need to understand the purpose and the outcomes of everything that's copied.
 
-### Keep structures flat
+*Keep structures flat*
 
 Do not create structures if you can. Do not create a folder if there are only 1-2 files in it. 
 
-### Follow one logic
+*Follow one logic*
 
 If you follow logic, follow it everywhere. If the logic doesn't work, come up with another one that covers all cases or states that there is no logic behind it.
 
