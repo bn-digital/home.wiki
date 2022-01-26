@@ -20,7 +20,11 @@ Read and review all `package.json` files: one global and one for each "package".
 
 ## Create a new component
 
+Each component should go to a `components` folder in a corresponding app (package). Create a folder there, and create ComponentName.tsx with the appropriate name inside. If you have a compound component, create a plain structure inside a component folder, but create an `index.tsx` file with a default export.
+
 ## Create a new page
+
+
 
 ## Update routing
 
