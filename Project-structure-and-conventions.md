@@ -125,7 +125,7 @@ src
 Notes:
 * Keep `components` and `pages` folders flat, do not create a folder with folders inside. 
 
-## Files naming conventions for a project
+## Naming conventions
 
 ### React Components
 * Components **should** be named in `UpperCamelCase` exactly as `function` or `const` name, like `ComponentName.tsx`
